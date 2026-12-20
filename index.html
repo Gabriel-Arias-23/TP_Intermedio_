@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Lad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="#hero" class="logo"><i class="bi bi-controller"></i> Studio Lad</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-texto">
+        <h1>Studio Lad - Gabriel Arias</h1>
+        <p class="hero-rol">Estudiante de Programación en Videojuegos UTN · Curso de Front-End Inicial</p>
+        <p>Este es mi trabajo, muestro mis proyectos, inspiraciones y hobbies (como <strong>Sneaky Cat</strong>), un juego que hice este año para mi carrera; además espero poder juntar todos mis hobbies en un solo lugar.</p>
+        <div class="hero-acciones">
+          <a href="https://gabylad.itch.io/" target="_blank" rel="noopener" class="btn">Perfil en itch.io</a>
+          <a href="#contacto" class="btn btn-borde">Contactar</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/img/main-menu.png" alt="Menú principal de Sneaky Cat" class="pixel-art">
+      </div>
+    </section>
+
+    <section id="equipo" class="seccion">
+      <h2>Conoce a nuestro equipo</h2>
+      <div class="cards-contenedor">
+        <article class="card">
+          <img src="assets/img/alesia.jpg" alt="Alesia">
+          <h3>Alesia</h3>
+          <p class="tag-juego">Aparición en Sneaky Cat</p>
+          <p>Ella es mi mascota y gran inspiración para muchos de mis proyectos. Demasiado curiosa y traviesa, siempre se mete en problemas.</p>
+          <a href="#sprite-alesia" class="btn btn-borde btn-card">Ver sprite</a>
+        </article>
+
+        <article class="card">
+          <img src="assets/img/toribio.jpg" alt="Toribio">
+          <h3>Toribio</h3>
+          <p>Solo duerme, come y es feliz, no hace mucho ya que es un viejito.</p>
+        </article>
+
+        <article class="card">
+          <img src="assets/img/napoleon.jpg" alt="Napoleón" class="foto-equipo-ajuste foto-napoleon">
+          <h3>Napoleón</h3>
+          <p class="tag-juego">Aparición en Sneaky Cat</p>
+          <p>Demasiado molesto para tener un cuerpo tan pequeño, siempre molesta a Alesia.</p>
+          <a href="#sprite-napoleon" class="btn btn-borde btn-card">Ver sprite</a>
+        </article>
+
+        <article class="card">
+          <img src="assets/img/minccino.jpg" alt="Minccino" class="foto-equipo-ajuste foto-minccino">
+          <h3>Minccino</h3>
+          <p>Lo único que hace es causar destrucción de muebles y adornos navideños, el resto del día solo descansa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeria" class="seccion">
+      <h2>Muestra de proyectos y hobbies</h2>
+
+      <h3 class="subtitulo-galeria">Imágenes del juego Sneaky Cat</h3>
+      <div class="galeria-juegos">
+        <img src="assets/img/alesia-plataformas.png" alt="Nivel de plataformas de Sneaky Cat" class="pixel-art">
+        <img id="sprite-alesia" src="assets/img/alesia-sprite.png" alt="Sprite de Alesia" class="pixel-art">
+        <img src="assets/img/main-menu.png" alt="Pantalla de título de Sneaky Cat" class="pixel-art">
+        <img src="assets/img/sneaky-cat-juego.png" alt="Captura de jugabilidad de Sneaky Cat" class="pixel-art">
+        <img id="sprite-napoleon" src="assets/img/napoleon-sprite.png" alt="Sprite de Napoleón en Sneaky Cat" class="pixel-art">
+      </div>
+
+      <h3 class="subtitulo-galeria">Dibujo</h3>
+      <div class="galeria-artes">
+        <img src="assets/img/dibujo.png" alt="Boceto en Krita">
+      </div>
+
+      <h3 class="subtitulo-galeria">Tejidos</h3>
+      <div class="galeria-artes">
+        <img src="assets/img/tejido-sin-cara.jpg" alt="Amigurumi tejido a crochet">
+        <img src="assets/img/tejido-espiral.jpg" alt="Tejido en espiral lila y negro">
+        <img src="assets/img/tejido-estrella.jpg" alt="Tejido con estrellas">
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Contacto</h2>
+      <form class="formulario">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" required>
+
+        <label for="motivo">Motivo</label>
+        <select id="motivo" name="motivo">
+          <option value="juego">Feedback de Sneaky Cat</option>
+          <option value="tejidos">Consulta sobre tejidos</option>
+          <option value="proyectos">Charla o proyectos</option>
+        </select>
+
+        <fieldset>
+          <legend>Preferencia de contacto</legend>
+          <label><input type="radio" name="canal" value="email" checked> Email</label>
+          <label><input type="radio" name="canal" value="telefono"> Teléfono</label>
+        </fieldset>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+        <div class="form-acciones">
+          <button type="submit" class="btn">Enviar</button>
+          <button type="reset" class="btn btn-secundario">Limpiar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><i class="bi bi-stars"></i> Studio Lad — Proyecto Intermedio</p>
+  </footer>
+
+</body>
+</html>

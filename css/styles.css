@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #1f2430;
+  color: #f3f4f6;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Header y navegación */
+.header {
+  background-color: #161a23;
+  border-bottom: 1px solid #2e3546;
+  padding: 1rem 1.5rem;
+}
+
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo,
+.nav-links a {
+  color: #f3f4f6;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nav-links a:hover {
+  color: #f4979c;
+}
+
+/* Hero */
+.hero {
+  width: 80%;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #282f3f;
+  border: 2px solid #f4979c;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-texto {
+  flex: 1 1 320px;
+}
+
+.hero h1 {
+  font-size: 2.3rem;
+  color: #f4979c;
+  margin-bottom: 0.35rem;
+}
+
+.hero-rol {
+  font-size: 0.95rem;
+  color: #d1d5db;
+  margin-bottom: 0.85rem;
+}
+
+.hero-media {
+  flex: 1 1 280px;
+}
+
+.hero-media img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+}
+
+.hero-acciones {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.25rem;
+}
+
+/* Botones */
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  background-color: #f4979c;
+  color: #161a23;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-borde {
+  background-color: transparent;
+  color: #f3f4f6;
+  border: 1.5px solid #f4979c;
+}
+
+.btn-secundario {
+  background-color: #4b5563;
+  color: #ffffff;
+}
+
+/* Secciones y cards */
+.seccion {
+  width: 80%;
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0;
+}
+
+.seccion h2 {
+  margin-bottom: 1.25rem;
+  color: #f9c6c9;
+}
+
+.cards-contenedor {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 230px;
+  background-color: #282f3f;
+  border: 1px solid #3c465d;
+  border-radius: 12px;
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.card img.foto-equipo-ajuste {
+  object-fit: cover;
+}
+
+.card img.foto-napoleon {
+  object-position: center 20%;
+}
+
+.card img.foto-minccino {
+  object-position: center 15%;
+}
+
+.tag-juego {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #f4979c;
+  margin-bottom: 0.4rem;
+}
+
+.btn-card {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Galería */
+.subtitulo-galeria {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 1.15rem;
+  color: #f3f4f6;
+}
+
+.galeria-contenedor,
+.galeria-juegos,
+.galeria-artes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.galeria-juegos img {
+  flex: 1 1 210px;
+  height: 190px;
+  object-fit: contain;
+  background-color: #161a23;
+  padding: 0.4rem;
+  border-radius: 8px;
+  border: 1px solid #3c465d;
+}
+
+.galeria-artes img {
+  flex: 1 1 220px;
+  max-width: 340px;
+  height: 240px;
+  object-fit: contain;
+  background-color: #161a23;
+  padding: 0.35rem;
+  border-radius: 8px;
+  border: 1px solid #3c465d;
+}
+
+.galeria-artes img[src*="dibujo"] {
+  max-width: 520px;
+  height: auto;
+  max-height: 360px;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Formulario de contacto */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 560px;
+  background-color: #282f3f;
+  padding: 1.5rem;
+  border: 1px solid #3c465d;
+  border-radius: 12px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #4b5563;
+  background-color: #161a23;
+  color: #f3f4f6;
+  font-family: inherit;
+}
+
+.formulario fieldset {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #4b5563;
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.form-acciones {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+/* Footer */
+.footer {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  text-align: center;
+  background-color: #161a23;
+  border-top: 1px solid #2e3546;
+  color: #d1d5db;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero,
+  .seccion {
+    width: 92%;
+  }
+
+  .galeria-artes img,
+  .galeria-artes img[src*="dibujo"] {
+    max-width: 100%;
+    height: auto;
+    max-height: 320px;
+  }
+}
